@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Thanuja – Portfolio
 
 A responsive portfolio built with HTML, CSS and vanilla JavaScript.
@@ -12,3 +13,6 @@ Unzip the folder and open `index.html` in a browser. An internet connection is n
 - Contact details: update `index.html` and `js/script.js`.
 
 The contact form opens a mailto draft. Sending directly from the page would need a backend or form service.
+=======
+# thanu-portfolio
+>>>>>>> 44159cd7abe40f00fd67f5d649ebe258dd7f117c
